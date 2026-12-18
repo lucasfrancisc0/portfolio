@@ -2,9 +2,9 @@
 
 Desenvolvedor Full Stack. Trabalho com TypeScript, Node.js, NestJS, Next.js e React em sistemas corporativos.
 
-## Estudos técnicos
+## Projetos pessoais
 
-**[Axiom](https://github.com/lucasfrancisc0/axiom)**: caderno de estudos sobre eletrônica digital e fundamentos da computação, com notas e experimentos de circuitos. A construção de um processador é o objetivo do estudo, não uma entrega concluída.
+**[Axiom](https://github.com/lucasfrancisc0/axiom)**: projeto em andamento para construir um processador próprio, dos transistores às portas lógicas, aos circuitos e ao conjunto de instruções. As notas e os experimentos documentam cada etapa da construção.
 
 ## Estudos de caso
 
